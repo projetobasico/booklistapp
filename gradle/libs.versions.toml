@@ -14,6 +14,8 @@ retrofitVersion = "2.11.0"
 okhttpVersion = "4.12.0"
 rxjavaVersion = "3.1.8"
 rxandroidVersion = "3.0.2"
+mockitoVersion = "5.1.1"
+mockitoKotlinVersion = "5.1.1"
 roomVersion = "2.6.1"
 accompanistVersion = "0.36.0"
 coilVersion = "2.5.0"
@@ -51,6 +53,10 @@ okhttp-logging = { group = "com.squareup.okhttp3", name = "logging-interceptor",
 # RxJava
 rxjava3 = { group = "io.reactivex.rxjava3", name = "rxjava", version.ref = "rxjavaVersion" }
 rxandroid3 = { group = "io.reactivex.rxjava3", name = "rxandroid", version.ref = "rxandroidVersion" }
+
+# Testing (minimal - only what's needed for RxJava testing)
+mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mockitoVersion" }
+mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", version.ref = "mockitoKotlinVersion" }
 
 # Room
 room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "roomVersion" }
